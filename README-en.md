@@ -67,15 +67,7 @@ Clean architecture • Maintainable code • Best practices
 
 </div>
 
----
-
-## 🐍 Contributions
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/gustvtech/gustvtech/output/github-contribution-grid-snake.svg"/>
-</div>
-
----
+<br/>
 
 ## 🔗 Platforms
 
