@@ -1,84 +1,39 @@
-<div align="right">
-  <a href="./README-en.md">
-    <img src="https://img.shields.io/badge/English-8A2BE2?style=for-the-badge&logo=googletranslate&logoColor=white"/>
-  </a>
-</div>
-
 <div align="center">
 
-<h2>Full-Stack Developer • Web & Mobile</h2>
+# Gustavo Rocha
 
-<p>
-Desenvolvimento de aplicações modernas, APIs escaláveis e soluções multiplataforma<br/>
-Arquitetura limpa • Código manutenível • Boas práticas
-</p>
-
-<a href="https://www.linkedin.com/in/gustvtech/">
-  <img src="https://img.shields.io/badge/LinkedIn-6A0DAD?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+### Desenvolvedor Full-Stack · Full-Stack Developer
 
 </div>
 
 ---
 
-## 🧠 O que faço
+## Sobre mim
 
-- Desenvolvimento **Full-Stack**
-- APIs REST escaláveis
-- Aplicações modernas e performáticas
-- Integração com bancos de dados
-- Foco em qualidade e boas práticas
+Formação em Análise e Desenvolvimento de Sistemas (ADS), com foco em desenvolvimento web e mobile. Trabalho com aplicações full-stack e APIs, buscando código claro, organizado e fácil de manter. Inglês fluente.
 
 ---
 
-## ⚙️ Tecnologias & Ferramentas
+## Stack
 
-<div align="center">
+![TypeScript](https://img.shields.io/badge/TypeScript-3B0764?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-4B0082?style=for-the-badge&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-581C87?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-6B21A8?style=for-the-badge&logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4C1D95?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-3B0764?style=for-the-badge&logo=git&logoColor=white)
 
-### Frontend
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"/>
+---
 
-<br/>
+## Projetos em destaque
 
-### Backend
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg"/>
+- **[fluxo-claro](https://github.com/gustvtech/fluxo-claro)** — Controle financeiro para pequenas empresas: contas a pagar e receber, fluxo de caixa e alertas de vencimento.
+- **[agenda-pet](https://github.com/gustvtech/agenda-pet)** — Gestão para pet shops e clínicas: agendamento de serviços, estoque com validade e lembretes.
+- **[vaga-radar](https://github.com/gustvtech/vaga-radar)** — Organizador de candidaturas: kanban de processos seletivos, prazos e estatísticas de retorno.
 
-<br/>
+---
 
-### Mobile & Data
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
+## Contato
 
-<br/>
-
-### Database & Tools
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"/>
-<img height="46" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg"/>
-
-</div>
-
-<br/>
-
-## 🔗 Plataformas
-
-<div align="center">
-
-<a href="https://cursos.alura.com.br/user/gustvtech">
-  <img src="https://img.shields.io/badge/Alura-8A2BE2?style=for-the-badge"/>
-</a>
-<a href="https://www.devmedia.com.br/perfil/gustavo-rodrigues-rocha">
-  <img src="https://img.shields.io/badge/DevMedia-993BC9?style=for-the-badge"/>
-</a>
-
-</div>
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-4B0082?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gustvtech)
+[![Linktree](https://img.shields.io/badge/Linktree-581C87?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/gustvtech)
