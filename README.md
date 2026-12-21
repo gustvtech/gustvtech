@@ -68,7 +68,7 @@ Formação em Análise e Desenvolvimento de Sistemas (ADS), com foco em desenvol
 
 ![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=gustvtech&show_icons=true&theme=tokyonight&bg_color=1a0b2e&title_color=a78bfa&icon_color=8b5cf6&text_color=e9d5ff&border_color=4c1d95)
 
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=gustvtech&layout=compact&theme=tokyonight&bg_color=1a0b2e&title_color=a78bfa&text_color=e9d5ff&border_color=4c1d95)
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=gustvtech&layout=compact&theme=tokyonight&bg_color=1a0b2e&title_color=a78bfa&icon_color=8b5cf6&text_color=e9d5ff&border_color=4c1d95)
 
 </div>
 
